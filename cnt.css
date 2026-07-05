@@ -1,0 +1,229 @@
+*{
+    margin: 0px;
+}
+body{
+    background-color: bisque;
+}
+
+
+
+/* header section  */
+
+
+.header, .div1 , .div2 , .div3{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+    background-color: rgb(255, 234, 0);
+    height: 70px; 
+
+  
+    
+}
+
+.logo{
+    height: 50px;
+    width: 50px;
+    cursor: pointer;
+}
+
+nav ul  {
+    display: flex;
+   list-style: none;
+   justify-content: space-between;
+   align-items: center;
+   gap: 40px;
+   
+}
+
+nav ul li a{
+    text-decoration: none;
+
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 1.1rem;
+}
+
+nav ul li a:hover{
+    color: rgb(47, 130, 255);
+    text-decoration: underline;
+       transition: 0.2s;
+
+}
+
+
+.div1{
+    margin: 0px 30px;
+    padding: 0px 30px;
+    /* justify-content: space-between;
+    align-items: center;
+    width: 25%; */
+}
+
+.div2{
+    /* width: 40%; */
+    justify-content: space-evenly;
+   
+}
+
+.div3{
+ margin: 0px 30px;
+    padding: 0px 30px;
+    gap: 20px;
+
+}
+
+.h2{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    cursor: pointer;
+}
+
+
+.btn{
+    padding: 5px 20px;
+    border: none;
+    border-radius: 5px;
+   background-color: transparent;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-size: 1.1rem;
+   cursor: pointer;
+}
+
+.btn a{
+   text-decoration: none;
+   color: rgb(0, 0, 0);
+}
+
+.btn:hover{
+    padding: 5px 20px;
+    border: none;
+    border-radius: 3px;
+   background-color: rgb(74, 185, 254) ;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-size: 1.1rem;
+   color: white;
+   transition: 0.4s;
+
+}
+
+#btn{
+    padding: 5px 20px;
+    border: none;
+    border-radius: 3px;
+   background-color: rgb(0, 157, 255);
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-size: 1.1rem;
+   color: white;
+   cursor: pointer;
+   
+}
+#btn a{
+    text-decoration: none;
+   color: rgb(255, 255, 255);
+}
+
+#btn:hover{
+    padding: 5px 20px;
+    border: none;
+    border-radius: 3px;
+   background-color:rgb(120, 200, 0) ;
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+   font-size: 1.1rem;
+   color: rgb(0, 0, 0);
+   transition: 0.4s;
+
+
+}
+
+
+
+/* login  */
+.login{
+    width: 50px;
+    height: 100px;
+
+}
+
+#login{
+    /* height: auto;
+    width: auto; */
+    /* align-items: center;
+    justify-content: center;
+    background-color: red;
+    padding: 50px; */
+    text-align: center;
+
+}
+.form{
+     height: 350px;
+    width: 300px;
+    align-items: center;
+    justify-content: center;
+    background-color: red;
+    padding: 50px;
+    margin: auto;
+    border: 2px solid rgb(0, 132, 255);
+    border-radius: 20px;
+
+}
+label{
+    color: white;
+    font-size: 1.3rem;
+    text-align: left;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+.cont{
+    font-size: 2rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding-top: 50px;
+}
+input{
+    height: 30px;
+    width:300px;
+    background-color: white;
+    color: black;
+    font-size: 1.1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 4px;
+    border: 2px solid rgb(0, 195, 255);
+}
+
+textarea{
+    height: 100px;
+    width:300px;
+    background-color: white;
+    color: black;
+    font-size: 1.1rem;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    border-radius: 8px;
+    border: 2px solid rgb(0, 195, 255);
+}
+
+.btn1{
+    cursor: pointer;
+    background-color: rgb(0, 145, 255);
+    border: 2px solid white;
+    color: white;
+}
+
+.btn1:hover{
+   cursor: pointer;
+    background-color: rgb(255, 208, 0);
+    border: 2px solid white;
+    color: rgb(0, 0, 0);
+}
+
+.btn2 {
+    cursor: pointer;
+    background-color: rgb(255, 208, 0);
+    border: 2px solid white;
+    color: rgb(0, 0, 0);
+}
+
+.btn2:hover{
+    cursor: pointer;
+    background-color: rgb(0, 145, 255);
+    border: 2px solid white;
+    color: white;
+}
